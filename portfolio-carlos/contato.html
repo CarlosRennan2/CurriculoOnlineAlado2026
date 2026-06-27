@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Rennan | Contato</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <nav>
+    <div class="nav-brand">&lt;<span>My Portifólio</span>/&gt;</div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html"     class="nav-link">Sobre mim</a></li>
+      <li><a href="formacao.html"  class="nav-link">Formação</a></li>
+      <li><a href="portfolio.html" class="nav-link">Portfólio</a></li>
+      <li><a href="contato.html"   class="nav-link">Contato</a></li>
+    </ul>
+    <div class="nav-controls">
+      <button id="theme-toggle" title="Alternar tema">🌙 Escuro</button>
+      <button id="menu-toggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       CONTEÚDO: CONTATO
+  ════════════════════════════════════════ -->
+  <main>
+    <section class="page-section">
+      <p class="section-label">// Vamos conversar! //</p>
+      <h2 class="section-title">Entre em <span>Contato</span><br>pelos canais abaixo: </h2>
+      <div class="divider"></div>
+
+      <div class="contact-wrapper">
+
+        <!-- Informações de contato -->
+        <div class="contact-info">
+          <p>Estou aberto a oportunidades na área de TI e segurança da informação, caso tenha interesse,
+             entre em contato comigo agora mesmo!</p>
+            
+            <a href="https://github.com/CarlosRennan2" target="_blank" class="contact-link">
+              <div class="contact-link-icon">💻</div>
+              <span>github.com/CarlosRennan2</span>
+            </a>
+            <a href="https://www.linkedin.com/in/carlos-rennan-barbosa-de-sales?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="contact-link">
+              <div class="contact-link-icon">🔗</div>
+              <span>linkedin.com/in/CarlosRennanBarbosa</span>
+            </a>
+            <a href="https://www.instagram.com/c_rennan04/" target="_blank" class="contact-link">
+              <div class="contact-link-icon">📸</div>
+              <span>Instagram: @c_rennan04</span>
+            </a>
+            <br>
+          </div>
+        </div>
+
+        <!-- Formulário de contato com validação JavaScript -->
+        <form class="contact-form" id="contact-form" novalidate>
+
+          <div class="form-group">
+            <label for="nome">Nome completo: </label>
+            <input type="text" id="nome" name="nome"
+                   placeholder="Insira seu nome aqui!" autocomplete="name" />
+            <span class="field-error" id="erro-nome">Por favor, informe seu nome.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">E-mail: </label>
+            <input type="email" id="email" name="email"
+                   placeholder="ex: joao987@gmil.com" autocomplete="email" />
+            <span class="field-error" id="erro-email">Informe um e-mail válido (ex: usuario@dominio.com).</span>
+          </div>
+
+          <div class="form-group">
+            <label for="mensagem">Mensagem: </label>
+            <textarea id="mensagem" name="mensagem" rows="5"
+                      placeholder="Escreva sua mensagem aqui!"></textarea>
+            <span class="field-error" id="erro-mensagem">A mensagem não pode estar vazia.</span>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+        </form>
+
+      </div><!-- /.contact-wrapper -->
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido com <span>♥</span> por CarlosRennan2 · HTML5 · CSS3 · JavaScript</p>
+  </footer>
+
+  <!-- Modal de confirmação de envio -->
+  <div class="modal-overlay" id="modal">
+    <div class="modal-box">
+      <div class="modal-icon">✅</div>
+      <h3 class="modal-title">Mensagem enviada!</h3>
+      <p class="modal-text">Obrigado pelo contato. Responderei em breve!</p>
+      <button class="btn btn-primary" id="modal-close">Fechar</button>
+    </div>
+  </div>
+
+  <!-- Scripts: compartilhado + validação específica do formulário -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact-form.js"></script>
+</body>
+</html>
